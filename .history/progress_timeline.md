@@ -6,3 +6,4 @@ This file is updated in small increments so each timeline commit has a real diff
 |---|---|
 | 2022-07-11 | chore: project structure cleanup |
 | 2022-07-13 | docs: add Orbis overview in README |
+| 2022-07-15 | chore: configure environment variables |
