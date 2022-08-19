@@ -10,3 +10,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-07-18 | chore: setup workflow management scaffold |
 | 2022-08-13 | fix: fix agent initialization bug |
 | 2022-08-16 | refactor: clean up base agent class |
+| 2022-08-19 | test: add base agent unit tests |
