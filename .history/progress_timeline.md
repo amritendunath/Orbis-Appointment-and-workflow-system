@@ -14,3 +14,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-08-22 | fix: handle agent state edge cases |
 | 2022-08-25 | refactor: improve agent builder pattern |
 | 2022-08-29 | perf: optimize agent initialization |
+| 2022-09-12 | fix: fix model serialization issue |
