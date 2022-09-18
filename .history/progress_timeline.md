@@ -16,3 +16,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-08-29 | perf: optimize agent initialization |
 | 2022-09-12 | fix: fix model serialization issue |
 | 2022-09-15 | refactor: improve model validation |
+| 2022-09-18 | test: add model unit tests |
