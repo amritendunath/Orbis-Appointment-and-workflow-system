@@ -18,3 +18,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-09-15 | refactor: improve model validation |
 | 2022-09-18 | test: add model unit tests |
 | 2022-09-21 | fix: handle optional fields in models |
+| 2022-09-24 | refactor: clean up model structure |
