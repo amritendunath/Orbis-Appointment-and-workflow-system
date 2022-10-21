@@ -21,3 +21,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-09-24 | refactor: clean up model structure |
 | 2022-09-27 | perf: optimize model loading |
 | 2022-10-18 | fix: fix prompt formatting issues |
+| 2022-10-21 | refactor: improve helper functions |
