@@ -27,3 +27,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-10-30 | perf: optimize tools execution speed |
 | 2022-11-15 | fix: fix api router path conflicts |
 | 2022-11-18 | feat: add request validation middleware |
+| 2022-11-21 | fix: fix cors headers in Orbis api |
