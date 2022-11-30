@@ -30,3 +30,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-11-21 | fix: fix cors headers in Orbis api |
 | 2022-11-24 | refactor: clean up api route handlers |
 | 2022-11-27 | test: add api endpoint tests |
+| 2022-11-30 | perf: improve api response time |
