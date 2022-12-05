@@ -31,3 +31,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-11-24 | refactor: clean up api route handlers |
 | 2022-11-27 | test: add api endpoint tests |
 | 2022-11-30 | perf: improve api response time |
+| 2022-12-05 | feat: add time slot conflict detection |
