@@ -36,3 +36,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-12-12 | fix: fix availability edge case bug |
 | 2022-12-15 | refactor: improve appointment lookup |
 | 2022-12-18 | test: add appointment scheduling tests |
+| 2022-12-21 | fix: resolve scheduling conflict bug |
