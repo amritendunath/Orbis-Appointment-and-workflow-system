@@ -38,3 +38,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2022-12-18 | test: add appointment scheduling tests |
 | 2022-12-21 | fix: resolve scheduling conflict bug |
 | 2022-12-27 | perf: optimize appointment queries |
+| 2023-01-06 | feat: add frontend routing setup |
