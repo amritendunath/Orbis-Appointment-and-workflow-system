@@ -41,3 +41,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-01-06 | feat: add frontend routing setup |
 | 2023-01-09 | feat: add appointment booking UI |
 | 2023-01-12 | feat: add workflow dashboard UI |
+| 2023-01-15 | feat: integrate frontend with backend api |
