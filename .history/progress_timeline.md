@@ -45,3 +45,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-01-18 | fix: fix frontend routing bug |
 | 2023-01-21 | style: improve Orbis UI styling |
 | 2023-01-24 | feat: add loading states in chat UI |
+| 2023-01-27 | fix: fix form validation in booking UI |
