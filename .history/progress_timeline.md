@@ -49,3 +49,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-01-30 | refactor: improve frontend component structure |
 | 2023-02-02 | feat: end-to-end appointment workflow |
 | 2023-02-06 | fix: fix cross-origin request issues |
+| 2023-02-09 | fix: fix agent response parsing error |
