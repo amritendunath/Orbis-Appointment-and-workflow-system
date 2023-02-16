@@ -51,3 +51,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-02-06 | fix: fix cross-origin request issues |
 | 2023-02-09 | fix: fix agent response parsing error |
 | 2023-02-13 | test: add integration tests |
+| 2023-02-16 | fix: fix booking confirmation flow |
