@@ -53,3 +53,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-02-13 | test: add integration tests |
 | 2023-02-16 | fix: fix booking confirmation flow |
 | 2023-02-19 | refactor: improve agent-api communication |
+| 2023-02-22 | perf: reduce end-to-end response latency |
