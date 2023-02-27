@@ -55,3 +55,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-02-19 | refactor: improve agent-api communication |
 | 2023-02-22 | perf: reduce end-to-end response latency |
 | 2023-02-25 | fix: fix session handling in Orbis |
+| 2023-02-27 | test: add end-to-end workflow tests |
