@@ -59,3 +59,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-03-02 | perf: optimize Orbis workflow pipeline |
 | 2023-03-06 | refactor: modularize workflow tools |
 | 2023-03-09 | perf: improve appointment lookup speed |
+| 2023-03-13 | refactor: clean up utils and helpers |
