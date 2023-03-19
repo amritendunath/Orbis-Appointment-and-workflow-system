@@ -61,3 +61,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-03-09 | perf: improve appointment lookup speed |
 | 2023-03-13 | refactor: clean up utils and helpers |
 | 2023-03-16 | fix: fix prompt injection edge case |
+| 2023-03-19 | perf: reduce model loading time |
