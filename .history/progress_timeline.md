@@ -72,3 +72,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-04-12 | fix: fix race condition in appointment scheduler |
 | 2023-04-15 | test: improve overall test coverage |
 | 2023-04-18 | fix: fix error handling in workflow tools |
+| 2023-04-21 | fix: fix api timeout handling |
