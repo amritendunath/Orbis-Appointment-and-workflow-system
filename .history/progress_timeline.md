@@ -75,3 +75,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-04-21 | fix: fix api timeout handling |
 | 2023-04-24 | test: add stress tests for availability |
 | 2023-04-27 | fix: fix agent fallback logic |
+| 2023-04-30 | docs: document Orbis testing strategy |
