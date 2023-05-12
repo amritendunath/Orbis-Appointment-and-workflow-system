@@ -79,3 +79,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-05-03 | feat: add appointment reminder workflow |
 | 2023-05-06 | feat: add cancellation flow |
 | 2023-05-09 | feat: add rescheduling workflow logic |
+| 2023-05-12 | fix: fix reminder notification bug |
