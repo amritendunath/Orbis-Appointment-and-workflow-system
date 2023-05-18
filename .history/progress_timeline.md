@@ -81,3 +81,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-05-09 | feat: add rescheduling workflow logic |
 | 2023-05-12 | fix: fix reminder notification bug |
 | 2023-05-15 | feat: add multi-timezone support |
+| 2023-05-18 | fix: fix timezone conversion bug |
