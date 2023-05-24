@@ -83,3 +83,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-05-15 | feat: add multi-timezone support |
 | 2023-05-18 | fix: fix timezone conversion bug |
 | 2023-05-21 | feat: add appointment history view |
+| 2023-05-24 | fix: fix history pagination bug |
