@@ -86,3 +86,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-05-24 | fix: fix history pagination bug |
 | 2023-05-27 | refactor: improve cancellation workflow |
 | 2023-05-30 | perf: optimize appointment queries |
+| 2023-06-02 | fix: final bug fixes before Orbis release |
