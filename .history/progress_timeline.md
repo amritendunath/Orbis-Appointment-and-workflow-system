@@ -94,3 +94,4 @@ This file is updated in small increments so each timeline commit has a real diff
 | 2023-06-17 | fix: fix production build errors |
 | 2023-06-19 | chore: bump version for Orbis v1.0 release |
 | 2023-06-21 | docs: finalize Orbis documentation |
+| 2023-06-23 | chore: update README with usage guide |
